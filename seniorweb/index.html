@@ -1,0 +1,449 @@
+<?php
+if (!isset($pageTitle)) $pageTitle = "Fakrbot";
+if (!isset($active)) $active = "";
+?>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title><?= htmlspecialchars($pageTitle) ?></title>
+  <link rel="stylesheet" href="/seniorweb/assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+  <a class="brand" href="/seniorweb/">
+  <img src="/seniorweb/assets/image/logo.png" class="logo-img" alt="Fakrbot Logo">
+  <div class="brand-text">
+    <span class="brand-main">FAKRBOT</span>
+    <span class="brand-sub">MIND TOGETHER</span>
+  </div>
+</a>
+    <button class="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+<nav class="nav">
+  <a href="/seniorweb/index.php#top">Home</a>
+  <a href="/seniorweb/index.php#objectives">Objectives</a>
+  <a href="/seniorweb/index.php#team">Team</a>
+  <a href="/seniorweb/index.php#abstract">Abstract</a>
+  <a href="/seniorweb/index.php#technologies">Technologies</a>
+  <a href="/seniorweb/index.php#system">Result</a>
+  <a href="/seniorweb/index.php#demo-english">Demo</a>
+</nav>
+
+  </div>
+</header>
+
+<main class="container page">
+
+<!-- ===== University Banner ===== -->
+<section class="uob-banner reveal">
+  <div class="uob-banner__shape uob-banner__shape--1"></div>
+  <div class="uob-banner__shape uob-banner__shape--2"></div>
+
+  <div class="uob-banner__content">
+    <div class="uob-banner__logoWrap">
+      <img src="/seniorweb/assets/image/unilogo.png" alt="UOB Logo" class="uob-banner__logo">
+    </div>
+
+    <h2 class="uob-banner__title">University of Bahrain</h2>
+    <h3 class="uob-banner__subtitle">College of Information Technology</h3>
+    <p class="uob-banner__text">Department of Computer Science</p>
+  </div>
+</section>
+
+<!-- ===== Overview ===== -->
+<section  id="objectives" class="section reveal">
+  <div class="section-heading">
+    <span class="section-kicker">Objectives</span>
+    <h2 class="sectionTitle">What is Fakrbot?</h2>
+    <p class="section-desc">
+      Fakrbot simplifies quiz creation by using AI to generate questions automatically,
+      saving time and improving learning efficiency.
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card__icon">01</div>
+      <h3>Problem</h3>
+      <p>Manual quiz creation is time-consuming and inefficient.</p>
+    </div>
+
+    <div class="card">
+      <div class="card__icon">02</div>
+      <h3>Solution</h3>
+      <p>AI-generated quizzes that are fast, accurate, and interactive.</p>
+    </div>
+
+    <div class="card">
+      <div class="card__icon">03</div>
+      <h3>Features</h3>
+      <p>Multiple question types, chatbot support, and instant feedback.</p>
+    </div>
+
+    <div class="card">
+      <div class="card__icon">04</div>
+      <h3>Users</h3>
+      <p>Students, teachers, and anyone who wants to learn smarter.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="section reveal">
+  <div class="cta-box">
+    <div>
+      <span class="section-kicker">Supervisor</span>
+      <h2>Dr. Ali Alsaffar</h2>
+      <p>Department of Computer Science</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Team Section ===== -->
+<section id="team" class="section reveal">
+  <div class="section-heading">
+    <span class="section-kicker">Our Team</span>
+    <h2 class="sectionTitle">Meet the Creators</h2>
+  </div>
+
+  <!-- NEW WRAPPER -->
+  <div class="team-wrapper">
+
+    <!-- LEFT: CARDS -->
+    <div class="team-grid">
+      <!-- Card 1 -->
+      <div class="team-card">
+        <div class="team-photo-wrap">
+          <img src="https://i1-c.pinimg.com/1200x/b1/48/8f/b1488fdac4488b4a116c6964c1735f60.jpg">
+        </div>
+        <h3 class="team-name">NOORA DUAIJ EID ALDOSRI</h3>
+        <p class="team-id">202102538</p>
+        <span class="team-major">SOFTWARE ENGINEERING</span>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="team-card">
+        <div class="team-photo-wrap">
+          <img src="https://i1-c.pinimg.com/1200x/b1/48/8f/b1488fdac4488b4a116c6964c1735f60.jpg">
+        </div>
+        <h3 class="team-name">DEEMA FALAH WEES MOHAMMED ALFALAH</h3>
+        <p class="team-id">202109061</p>
+        <span class="team-major">SOFTWARE ENGINEERING</span>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="team-card">
+        <div class="team-photo-wrap">
+          <img src="https://i1-c.pinimg.com/1200x/b1/48/8f/b1488fdac4488b4a116c6964c1735f60.jpg">
+        </div>
+        <h3 class="team-name">TUQA SAYED ABBAS AHMED KADHEM</h3>
+        <p class="team-id">202006846</p>
+        <span class="team-major">SOFTWARE ENGINEERING</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: IMAGE -->
+    <div class="team-image">
+      <img src="assets\image\Gemini_Generated_Image_us4g4lus4g4lus4g-removebg-preview.png" alt="Team Image">
+    </div>
+
+  </div>
+</section>
+
+<section id="abstract" class="section reveal abstract-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-kicker">Abstract</span>
+      <h2 class="sectionTitle">FakrBot Abstract</h2>
+    </div>
+
+    <div class="abstract-box">
+
+      <p>
+        Formative assessment is an effective method for improving student performance and encouraging self-learning. 
+        Our project proposes an intelligent assessment system that uses machine learning to generate personalized 
+        questions based on learners’ progress. The system presents educational content, evaluates understanding 
+        through short questions, and provides adaptive feedback and grading to support improvement.
+      </p>
+
+      <p>
+       The system also integrates a large language model such as ChatGPT to enable interactive communication between
+       learners and the platform. By offering personalized assessment and meaningful feedback, the system aims to
+       enhance the overall learning experience.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<section id="technologies" class="section reveal abstract-section">
+
+  <div class="section-heading">
+    <span class="section-kicker">Technologies</span>
+    <h2 class="sectionTitle">Programming Languages</h2>
+  </div>
+
+  <div class="tech-wrapper">
+
+    <!-- Python -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets/image/python.logo-removebg-preview.png" alt="Python">
+      </div>
+      <h3>Python</h3>
+    </div>
+
+    <!-- Dart -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src= "assets\image\dart.logo-removebg-preview.png" alt="Dart">
+      </div>
+      <h3>Dart</h3>
+    </div>
+
+  </div>
+</section>
+
+<section id="database" class="section reveal abstract-section">
+
+  <div class="section-heading">
+    <span class="section-kicker">Backend</span>
+    <h2 class="sectionTitle">Database & Storage</h2>
+  </div>
+
+  <div class="tech-wrapper">
+
+    <!-- SQL Database -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\my.php.admin-removebg-preview.png" alt="php My Admin">
+      </div>
+      <h3>php My Admin</h3>
+    </div>
+
+    <!-- Firebase Authentication -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\New_Firebase_Icon_Sticker-removebg-preview.png" alt="Firebase Authentication">
+      </div>
+      <h3>Firebase Authentication</h3>
+    </div>
+
+  </div>
+</section>
+
+<section id="tools" class="section reveal abstract-section">
+
+  <div class="section-heading">
+    <span class="section-kicker">Development Stack</span>
+    <h2 class="sectionTitle">Platforms & Frameworks</h2>
+  </div>
+
+  <div class="tech-wrapper">
+
+    <!-- VS Code -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\New_Vs_Code_Icon_Sticker-removebg-preview.png" alt="VS Code">
+      </div>
+      <h3>Visual Studio Code</h3>
+    </div>
+
+    <!-- Draw.io -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\Draw_io-removebg-preview.png" alt="Draw.io">
+      </div>
+      <h3>Draw.io</h3>
+    </div>
+
+    <!-- Canva -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\download__4_-removebg-preview.png" alt="Canva">
+      </div>
+      <h3>Canva</h3>
+    </div>
+
+    <!-- Story Tribe -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\Story_Tribe_logo_-removebg-preview.png" alt="Story Tribe">
+      </div>
+      <h3>Story Tribe</h3>
+    </div>
+
+    <!-- Flutter -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\Flutter_Vector_Logo-removebg-preview.png" alt="Flutter">
+      </div>
+      <h3>Flutter</h3>
+    </div>
+
+    <!-- FastAPI -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\FastAPI_Logo_PNG_Vector__SVG__Free_Download-removebg-preview.png" alt="FastAPI">
+      </div>
+      <h3>FastAPI</h3>
+    </div>
+
+    <!-- Teams -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\Microsoft_Teams_Logo_PNG_Vector__SVG__Free_Download-removebg-preview.png" alt="Teams">
+      </div>
+      <h3>Microsoft Teams</h3>
+    </div>
+
+    <!-- OpenAI -->
+    <div class="abstract-box tech-box">
+      <div class="tech-img">
+        <img src="assets\image\OpenAI_Logo_-_United_States-removebg-preview.png" alt="OpenAI">
+      </div>
+      <h3>OpenAI</h3>
+    </div>
+
+  </div>
+</section>
+
+<section id="system" class="section reveal abstract-section">
+
+  <div class="section-heading">
+    <span class="section-kicker">System</span>
+    <h2 class="sectionTitle">System Screenshot</h2>
+  </div>
+
+  <div class="system-wrapper">
+
+    <div class="abstract-box system-box">
+      
+      <div class="system-img">
+        <img src="assets\image\system screenshot.jpeg" alt="System Screenshot">
+      </div>
+
+      <h3>Fakrbot System Overview</h3>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="demo-english" class="section reveal abstract-section">
+
+  <div class="section-heading">
+    <span class="section-kicker">Demo</span>
+    <h2 class="sectionTitle">System Demo Video (English Version)</h2>
+  </div>
+
+  <div class="demo-wrapper">
+
+    <div class="abstract-box demo-box">
+
+      <video controls class="demo-video">
+        <source src="assets\video\english.version.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <h3>Fakrbot App Demo</h3>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="demo-arabic" class="section reveal abstract-section">
+
+  <div class="section-heading">
+    <span class="section-kicker">Demo</span>
+    <h2 class="sectionTitle">System Demo Video (Arabic Version)</h2>
+  </div>
+
+  <div class="demo-wrapper">
+
+    <div class="abstract-box demo-box">
+
+      <video controls class="demo-video">
+        <source src="assets\video\Arabic.version.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <h3>Fakrbot App Demo</h3>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="demo-live" class="section reveal abstract-section">
+
+  <div class="section-heading">
+    <span class="section-kicker">Demo</span>
+    <h2 class="sectionTitle">Live Demo</h2>
+  </div>
+
+  <div class="demo-wrapper">
+
+    <div class="abstract-box demo-box">
+
+      <video controls class="demo-video">
+        <source src="assets\video\demo.app.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <h3>Fakrbot App Live Demo</h3>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="conclusion" class="section reveal abstract-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-kicker">Conclusion</span>
+      <h2 class="sectionTitle">FakrBot Conclusion</h2>
+    </div>
+
+    <div class="abstract-box">
+
+      <p>
+       The FakrBot system successfully leverages machine learning and natural language processing to transform
+        user-provided educational content into an adaptive, interactive, and personalized assessment platform.
+      </p>
+
+
+    </div>
+  </div>
+</section>
+
+
+
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>© <?= date('Y') ?> Fakrbot • Senior Project</p>
+  </div>
+</footer>
+
+<script src="/seniorweb/assets/js/main.js"></script>
+</body>
+</html>
